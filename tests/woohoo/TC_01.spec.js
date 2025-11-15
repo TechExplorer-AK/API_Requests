@@ -21,7 +21,8 @@ test('',async({page})=>{
         // console.log(await opt.textContent());
         
         console.log(await opt.textContent());
-      
+        console.log("test execution completed");
+        
         
       }
       
