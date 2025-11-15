@@ -1,0 +1,14 @@
+{
+    "url":"http://106.51.75.38:9017/",
+    "username":"doctor@doc.com",
+    "password":"Rekha@098",
+    "patient":"Ravi Kumar",
+    "homeUrl":"http://106.51.75.38:9017/index.php?doctor",
+    "addAppointPage":"Add Appoinment",
+    "pUsername":"ravi24@gmail.com",
+     "pPwd": "Ravi@582",
+     "expDate":"November 2025",
+     "day":13,
+     "doctor":"Rekha"
+     
+}
